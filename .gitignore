@@ -1,0 +1,12 @@
+# python / notebooks
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+# local datasets / images / outputs
+**/img/
+**/data/
+*.pth
+# macOS
+.DS_Store
